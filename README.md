@@ -17,20 +17,6 @@
 
 <br>
 
-### Selected work
-
-<table>
-  <tr><td><b>Course Planner</b></td><td>Helps IIT Madras students plan their courses. Live in four degree programmes.</td><td><sub>Flask · PostgreSQL · BigQuery</sub></td></tr>
-  <tr><td><b>Paradox Fest Platform</b></td><td>Runs events, sign-ups and attendance for the IIT Madras BS student fest.</td><td><sub>Next.js · NestJS · PostgreSQL</sub></td></tr>
-  <tr><td><b><a href="https://kaya-ai-iit-hackathon-2026.devpost.com/">FieldPilot AI</a></b></td><td>A phone camera that watches a construction site and warns workers out loud. Kaya AI Hackathon finalist.</td><td><sub>YOLO · FastAPI · Local LLM</sub></td></tr>
-  <tr><td><b><a href="https://github.com/ManasBytes/altimap">AltiMap</a></b></td><td>Estimates every building's height from one overhead photo. ISRO challenge, Smart India Hackathon 2026.</td><td><sub>PyTorch · DINOv2</sub></td></tr>
-  <tr><td><b>Live Dress Try-On</b></td><td>A live mirror that shows you wearing a dress as you move. In progress.</td><td><sub>MediaPipe · WebRTC · FastAPI</sub></td></tr>
-  <tr><td><b>DealFlow360</b></td><td>Tracks a sale from first quote to final delivery. Odoo Hackathon finalist.</td><td><sub>Next.js · Django REST</sub></td></tr>
-  <tr><td><b><a href="https://github.com/DilaveshKanz/Webops-RAG-Project">Discourse Q&amp;A</a></b></td><td>Answers student questions from the course forum, with sources.</td><td><sub>FastAPI · ChromaDB</sub></td></tr>
-</table>
-
-<sub>Most of this work lives in private or team repositories. Details on <a href="https://dilaveshkanz.github.io">the website</a>.</sub>
-
 ### Experience
 
 <table>
@@ -42,7 +28,7 @@
 
 ### Now
 
-- Fine-tuning AltiMap for **Smart India Hackathon 2026**
+- Competing in **Smart India Hackathon 2026**
 - Building fest modules on the **Paradox WebOps** core team
 - Competing in **e-Yantra**, the IIT Bombay robotics competition
 
