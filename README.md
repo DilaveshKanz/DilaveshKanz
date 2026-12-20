@@ -17,15 +17,6 @@
 
 <br>
 
-### Experience
-
-<table>
-  <tr><td><b>CODE, IIT Madras</b></td><td>Software Developer Intern</td><td><sub>Jul 2026 – now</sub></td></tr>
-  <tr><td></td><td>Operations Intern</td><td><sub>Mar – Jun 2026</sub></td></tr>
-  <tr><td><b>Paradox, IIT Madras</b></td><td>WebOps Core</td><td><sub>Nov 2025 – now</sub></td></tr>
-  <tr><td></td><td>Graphic Design, Paradox Multimedia</td><td><sub>Aug 2024 – 2025</sub></td></tr>
-</table>
-
 ### Now
 
 - Competing in **Smart India Hackathon 2026**
