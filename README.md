@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://dilaveshkanz.github.io">
-    <img src="https://readme-typing-svg.demolab.com?font=Geist+Mono&size=15&duration=2600&pause=1000&color=8A8A87&center=true&vCenter=true&width=620&lines=Making+AI+happen.+For+real.;Training+vision+models+%C2%B7+shipping+web+apps;Software+developer+at+CODE%2C+IIT+Madras;WebOps+core+at+Paradox%2C+IIT+Madras" alt="Making AI happen. For real.">
+    <img src="https://readme-typing-svg.demolab.com?font=Geist+Mono&size=15&duration=2600&pause=1000&color=8A8A87&center=true&vCenter=true&width=620&lines=Making+AI+happen.+For+real.;Training+vision+models+%C2%B7+shipping+web+apps;Building+at+IIT+Madras" alt="Making AI happen. For real.">
   </a>
 </p>
 
@@ -20,7 +20,6 @@
 ### Now
 
 - Competing in **Smart India Hackathon 2026**
-- Building fest modules on the **Paradox WebOps** core team
 - Competing in **e-Yantra**, the IIT Bombay robotics competition
 
 ### Toolbox
